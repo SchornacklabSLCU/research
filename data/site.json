@@ -1,0 +1,48 @@
+{
+  "name": "Sebastian Schornack",
+  "role": "Research Professor and Senior Group Leader, Sainsbury Laboratory, University of Cambridge (SLCU)",
+  "statement": "Pathogens and beneficial fungi both build homes inside plant cells. My group asks how far they use the same host machinery to get in, and where symbiosis ends and disease begins.",
+  "links": [
+    {"label": "SLCU group page", "url": "https://www.slcu.cam.ac.uk/research/schornack-group"},
+    {"label": "ORCID", "url": "https://orcid.org/0000-0002-7836-5881"},
+    {"label": "Google Scholar", "url": "https://scholar.google.com/citations?user=iJScODIAAAAJ&hl=en"}
+  ],
+  "updated": "19 December 2026",
+  "eras": [
+    {"from": 2000, "to": 2008.4, "place": "Halle", "label": "Martin Luther University Halle", "text": "Diploma and PhD (2006) cloning the tomato resistance gene Bs4; short postdoc that co-discovered the TAL effector code."},
+    {"from": 2008.4, "to": 2013, "place": "Norwich", "label": "The Sainsbury Laboratory, Norwich", "text": "DFG-funded postdoc with Sophien Kamoun on Phytophthora effectors and the host cell."},
+    {"from": 2013, "to": 2027, "place": "Cambridge", "label": "Sainsbury Laboratory, Cambridge", "text": "Gatsby Fellow and Royal Society University Research Fellow (2013), Principal Gatsby Fellow (2019), Research Professor (2024)."}
+  ],
+  "milestones": [
+    {"year": 2006, "text": "PhD"},
+    {"year": 2009.9, "text": "TAL code"},
+    {"year": 2013.2, "text": "Own group"},
+    {"year": 2019.2, "text": "Principal Gatsby Fellow"},
+    {"year": 2024.2, "text": "Research Professor"}
+  ],
+  "lines": [
+    {"id": "R", "name": "Bacterial effectors and plant resistance", "short": "Bacterial effectors", "color": "#f2c14e", "parent": null,
+     "text": "Where it started, in Halle with Ulla Bonas and Thomas Lahaye: map-based cloning of the tomato Bs4 resistance gene, recognition of AvrBs3-family effectors, and co-discovery of the TAL effector DNA-binding code that later made TALEN genome editing possible. The line came back in 2026 with type III effectors of symbiotic rhizobia."},
+    {"id": "E", "name": "Oomycete effectors and host cell biology", "short": "Oomycete effectors", "color": "#5ccbe6", "parent": "R",
+     "text": "From 2008 in Sophien Kamoun's group in Norwich, and on in Cambridge: how Phytophthora RXLR and CRN effectors get into host cells, which host proteins they bind, and how they redirect secretion, vesicle trafficking and autophagy at the haustorial interface."},
+    {"id": "G", "name": "Pathogen genomes and secretomes", "short": "Genomes", "color": "#a990ff", "parent": "E",
+     "text": "Genomes of oomycete and bacterial pathogens, and tools to mine them: Phytophthora infestans, Plasmopara halstedii, Peronospora belbahrii, banana Xanthomonas wilt, and the SecretSanta secretome pipeline."},
+    {"id": "S", "name": "Symbiosis meets pathogenesis", "short": "Symbiosis vs pathogenesis", "color": "#ec5a8c", "parent": "E",
+     "text": "The question that defines the Cambridge lab: do beneficial fungi and pathogens use the same host processes to get inside roots? Comparing arbuscular mycorrhiza with root infection by Phytophthora palmivora in Medicago, Nicotiana and barley turned up shared genes (RAM2, RAD1), developmental cell wall barriers and the balancing receptor ARK."},
+    {"id": "M", "name": "Mycorrhiza and beneficial microbes", "short": "Mycorrhiza", "color": "#b9e35c", "parent": "R",
+     "text": "Arbuscular mycorrhizal fungi, Mucoromycotina fine root endophytes, rhizobia and the root microbiome: how mutualisms are set up, measured and named, reaching back to a 407-million-year-old fossil arbuscule."},
+    {"id": "L", "name": "Evolution across land plants", "short": "Land plant evolution", "color": "#3fc495", "parent": "S",
+     "text": "The liverwort Marchantia polymorpha as a window on which infection and defence mechanisms are ancient: oomycete infection of liverworts, conserved biochemical defences, NLR domains, cell walls, transcription factors and the Marchantia pangenome."},
+    {"id": "T", "name": "Tools and imaging", "short": "Tools", "color": "#f4895f", "parent": "E",
+     "text": "Methods that make colonisation visible and countable: GFP chromobodies, the deep-learning tools AMFinder and MycorrhizaFinder, MycoRed betalain reporters, selection markers for Phytophthora and Marchantia, and common standards for plant synthetic biology."}
+  ],
+  "chapters": [
+    {"from": 2001, "to": 2006, "title": "A gene for resistance", "text": "Fine-mapping and cloning the tomato Bs4 immune receptor."},
+    {"from": 2009, "to": 2010, "title": "Reading the TAL code", "text": "Two residues per repeat, one DNA base: the code behind TALENs."},
+    {"from": 2009, "to": 2013, "title": "Inside the host cell", "text": "Phytophthora effectors, the P. infestans genome and the haustorial interface."},
+    {"from": 2012, "to": 2017, "title": "Same doors, different guests", "text": "Mycorrhizal fungi and Phytophthora rely on a shared host process to colonise."},
+    {"from": 2018, "to": 2024, "title": "Back to the first land plants", "text": "Phytophthora infects liverworts, so these strategies predate roots."},
+    {"from": 2021, "to": 2026, "title": "Making colonisation countable", "text": "Deep learning and living pigments turn microscopy into numbers."},
+    {"from": 2024, "to": 2026, "title": "Balance, fossils, networks", "text": "ARK across land plants, a 407-million-year-old arbuscule, co-colonised roots."}
+  ]
+}

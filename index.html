@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sebastian Schornack: research and publications</title>
+<meta name="claude:search" content="An interactive research portfolio of a plant–microbe biologist. Papers grow along branching research lines on a timeline, can be rearranged into clusters by topic, microbe, host plant or article type, and link to a co-author network and a searchable library. Dark soil-toned design with root- and hypha-like strands, like a living mycelium chart.">
+<meta name="description" content="Research lines, publications and collaborators of Sebastian Schornack, Sainsbury Laboratory, University of Cambridge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Calibri / Calibri Light are used where installed (Windows, Mac with Office); Carlito, a free metric-compatible match, elsewhere -->
+<link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Sebastian Schornack</a>
+    <nav class="main" aria-label="Sections">
+      <a href="#timeline-view">Timeline</a>
+      <a href="#lines">Research lines</a>
+      <a href="#map">Topic map</a>
+      <a href="#people">People</a>
+      <a href="#library">Publications</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Sebastian Schornack</h1>
+        <p class="role" id="role">Research Professor and Senior Group Leader, Sainsbury Laboratory, University of Cambridge</p>
+        <div class="stats" id="stats"></div>
+      </div>
+      <p class="statement" id="statement">Pathogens and beneficial fungi both build homes inside plant cells. My group asks how far they use the same host machinery to get in, and where symbiosis ends and disease begins.</p>
+    </div>
+  </div>
+
+  <div id="timeline-view">
+    <div class="wrap toolbar">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search titles, people, organisms, e.g. Marchantia or Kamoun" aria-label="Search publications"></label>
+      <div class="seg" role="group" aria-label="Which papers">
+        <button id="r-all" aria-pressed="true">All papers</button>
+        <button id="r-lab" aria-pressed="false">Own lab (senior author)</button>
+        <button id="r-hl" aria-pressed="false">Key papers</button>
+      </div>
+    </div>
+    <div class="tl-shell"><svg id="timeline" role="img" aria-label="Timeline of research lines branching over time, with each paper as a dot"></svg></div>
+    <div class="wrap">
+      <p class="hint swipe">On a phone, swipe sideways along the timeline.</p>
+      <div class="chapters" id="chapters"></div>
+    </div>
+  </div>
+
+  <section id="lines">
+    <div class="wrap">
+      <h2>Seven lines, one question</h2>
+      <p class="question">How do beneficial and detrimental microbes live inside living plant cells?</p>
+      <p class="lede">The seven lines below come at that question from different directions: bacterial effectors that read DNA, oomycetes that redirect host traffic, fungi that live inside roots, and plants old enough to show which of these tricks are ancient.</p>
+      <div class="lines" id="line-cards"></div>
+    </div>
+  </section>
+
+  <section id="map">
+    <div class="wrap">
+      <h2>Arrange the papers</h2>
+      <p class="lede">Every paper is a cell. Regroup them by research line, by the microbe or host plant studied, by article type or by decade, and drag any cell to look closer.</p>
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Arrange by" id="arrange"></div>
+      </div>
+      <div class="map-shell"><svg id="topicmap" role="img" aria-label="Clusters of papers"></svg></div>
+    </div>
+  </section>
+
+  <section id="people">
+    <div class="wrap">
+      <h2>The people behind the papers</h2>
+      <p class="lede">Co-authors, sized by the papers shared and coloured by the research line they most often worked on. Click a person to see what you made together. Consortium papers with more than 25 authors are left out of the network.</p>
+      <div class="toolbar">
+        <label class="slider">Show people with at least <input type="range" id="minShared" min="1" max="5" value="2"> <b id="minSharedV">2</b> shared papers</label>
+      </div>
+      <div class="people-grid">
+        <div class="net-shell"><svg id="network" role="img" aria-label="Co-author network"></svg></div>
+        <div class="panel" id="person-panel"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <h2>All publications</h2>
+      <p class="lede" id="lib-lede">The complete list, newest first.</p>
+      <div class="lib-tools">
+        <div class="filters" id="lib-filters"></div>
+      </div>
+      <div id="lib-list"><p class="loading">Loading publications…</p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>Three labs, one path</h2>
+      <div class="eras" id="eras"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links" id="links"></div>
+    <p id="updated">Publication data from PubMed.</p>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Paper details"></aside>
+<div class="tip" id="tip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
